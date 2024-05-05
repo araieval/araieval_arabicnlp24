@@ -54,7 +54,11 @@ Email: [araieval@googlegroups.com](araieval@googlegroups.com)
 Please find relevant papers below:
 
 <a id="1">[1]</a>
-Maram Hasanain, and Fatema Ahmed and Firoj Alam. "Can GPT-4 Identify Propaganda? Annotation and Detection of Propaganda Spans in News Articles." arXiv preprint arXiv:2402.17478 (2024).
+Maram Hasanain, Md. Arid Hasan, Reem Suwaileh, Md. Rafiul Biswas, Wajdi Zaghouani, and Firoj Alam. "ArAIEval Shared Task: Propagandistic Techniques Detection in Unimodal and Multimodal Arabic Content". In Proceedings of the Second Arabic Natural Language Processing Conference (ArabicNLP 2024), August 2024, Bangkok. Association for Computational Linguistics.
+<br>
+
+<a id="1">[1]</a>
+Maram Hasanain, Fatema Ahmed, and Firoj Alam. "Can GPT-4 Identify Propaganda? Annotation and Detection of Propaganda Spans in News Articles." In Proceedings of the 2024 Joint International Conference On Computational Linguistics, Language Resources And Evaluation (LREC-COLING 2024), 2024.
 <br>
 <a id="2">[2]</a>
 Maram Hasanain and Fatema Ahmed and Firoj Alam. "Large Language Models for Propaganda Span Annotation." arXiv preprint arXiv:2311.09812 (2023).
