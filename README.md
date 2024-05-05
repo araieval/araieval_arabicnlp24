@@ -57,16 +57,16 @@ Please find relevant papers below:
 Maram Hasanain, Md. Arid Hasan, Reem Suwaileh, Md. Rafiul Biswas, Wajdi Zaghouani, and Firoj Alam. "ArAIEval Shared Task: Propagandistic Techniques Detection in Unimodal and Multimodal Arabic Content". In Proceedings of the Second Arabic Natural Language Processing Conference (ArabicNLP 2024), August 2024, Bangkok. Association for Computational Linguistics.
 <br>
 
-<a id="1">[1]</a>
+<a id="2">[1]</a>
 Maram Hasanain, Fatema Ahmed, and Firoj Alam. "Can GPT-4 Identify Propaganda? Annotation and Detection of Propaganda Spans in News Articles." In Proceedings of the 2024 Joint International Conference On Computational Linguistics, Language Resources And Evaluation (LREC-COLING 2024), 2024.
 <br>
-<a id="2">[2]</a>
+<a id="3">[2]</a>
 Maram Hasanain and Fatema Ahmed and Firoj Alam. "Large Language Models for Propaganda Span Annotation." arXiv preprint arXiv:2311.09812 (2023).
 <br>
-<a id="3">[3]</a>
+<a id="4">[3]</a>
 Maram Hasanain, Firoj Alam, Hamdy Mubarak, Samir Abdaljalil, Wajdi Zaghouani, Preslav Nakov, Giovanni Da San Martino, and Abed Alhakim Freihat. 2023. "ArAIEval Shared Task: Persuasion Techniques and Disinformation Detection in Arabic Text." In Proceedings of the First Arabic Natural Language Processing Conference (ArabicNLP 2023), December. Singapore: Association for Computational Linguistics.
 <br>
-<a id="4">[4]</a>
+<a id="5">[4]</a>
 Firoj Alam, Hamdy Mubarak, Wajdi Zaghouani, Giovanni Da San Martino, and Preslav Nakov. 2022. "Overview of the WANLP 2022 Shared Task on Propaganda Detection in Arabic.", In Proceedings of the Seventh Arabic Natural Language Processing Workshop (WANLP), 108–118, December. Abu Dhabi, United Arab Emirates (Hybrid): Association for Computational Linguistics. [https://aclanthology.org/2022.wanlp-1.11](https://aclanthology.org/2022.wanlp-1.11).
 <br>
 
