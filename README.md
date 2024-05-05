@@ -38,6 +38,18 @@ Slack Channel: [join](https://join.slack.com/t/araieval/shared_invite/zt-20rzypx
 Email: [araieval@googlegroups.com](araieval@googlegroups.com)
 
 # Citation
+**The task overview paper must be cited:**
+```
+@inproceedings{araieval:arabicnlp2024-overview,
+    title = {{ArAIEval Shared Task}: Propagandistic Techniques Detection in Unimodal and Multimodal Arabic Content},
+    author = "Hasanain, Maram and Hasan, Md. Arid and Suwaileh, Reem and Biswas, Md. Rafiul and Zaghouani, Wajdi and Alam, Firoj",
+    booktitle = "Proceedings of the Second Arabic Natural Language Processing Conference (ArabicNLP 2024)",
+    month = Aug,
+    year = "2024",
+    address = "Bangkok",
+    publisher = "Association for Computational Linguistics",
+}
+```
 
 Please find relevant papers below:
 
