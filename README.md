@@ -42,7 +42,7 @@ Email: [araieval@googlegroups.com](araieval@googlegroups.com)
 ```
 @inproceedings{araieval:arabicnlp2024-overview,
     title = {{ArAIEval Shared Task}: Propagandistic Techniques Detection in Unimodal and Multimodal Arabic Content},
-    author = "Hasanain, Maram and Hasan, Md. Arid and Suwaileh, Reem and Biswas, Md. Rafiul and Zaghouani, Wajdi and Alam, Firoj",
+    author = "Hasanain, Maram and Hasan, Md. Arid and Suwaileh, Reem and Ahmed, Fatema and Biswas, Md. Rafiul and Zaghouani, Wajdi and Alam, Firoj",
     booktitle = "Proceedings of the Second Arabic Natural Language Processing Conference (ArabicNLP 2024)",
     month = Aug,
     year = "2024",
@@ -54,7 +54,7 @@ Email: [araieval@googlegroups.com](araieval@googlegroups.com)
 Please find relevant papers below:
 
 <a id="1">[1]</a>
-Maram Hasanain, Md. Arid Hasan, Reem Suwaileh, Md. Rafiul Biswas, Wajdi Zaghouani, and Firoj Alam. "ArAIEval Shared Task: Propagandistic Techniques Detection in Unimodal and Multimodal Arabic Content". In Proceedings of the Second Arabic Natural Language Processing Conference (ArabicNLP 2024), August 2024, Bangkok. Association for Computational Linguistics.
+Maram Hasanain, Md. Arid Hasan, Reem Suwaileh, Fatema Ahmed, Md. Rafiul Biswas, Wajdi Zaghouani, and Firoj Alam. "ArAIEval Shared Task: Propagandistic Techniques Detection in Unimodal and Multimodal Arabic Content". In Proceedings of the Second Arabic Natural Language Processing Conference (ArabicNLP 2024), August 2024, Bangkok. Association for Computational Linguistics.
 <br>
 <a id="2">[2]</a>
 Maram Hasanain, Fatema Ahmed, and Firoj Alam. "Can GPT-4 Identify Propaganda? Annotation and Detection of Propaganda Spans in News Articles." In Proceedings of the 2024 Joint International Conference On Computational Linguistics, Language Resources And Evaluation (LREC-COLING 2024), 2024.
