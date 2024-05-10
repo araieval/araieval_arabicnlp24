@@ -85,7 +85,12 @@ Firoj Alam, Hamdy Mubarak, Wajdi Zaghouani, Giovanni Da San Martino, and Preslav
   author={Hasanain, Maram and Ahmed, Fatema and Alam, Firoj},
   booktitle = "Proceedings of the 2024 Joint International Conference On Computational Linguistics, Language Resources And Evaluation",
   series = "LREC-COLING 2024",
+<<<<<<< HEAD
   year={2024}
+=======
+  year={2024},
+  address={Torino, Italy}
+>>>>>>> 112c47f (updated bib)
 }
 
 @InProceedings{dimitrov-EtAl:2024:SemEval2024,
