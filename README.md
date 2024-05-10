@@ -39,6 +39,8 @@ Email: [araieval@googlegroups.com](araieval@googlegroups.com)
 
 # Citation
 **The task overview paper must be cited:**
+- Maram Hasanain, Md. Arid Hasan, Fatema Ahmed, Reem Suwaileh, Md. Rafiul Biswas, Wajdi Zaghouani, and Firoj Alam. "ArAIEval Shared Task: Propagandistic Techniques Detection in Unimodal and Multimodal Arabic Content". In Proceedings of the Second Arabic Natural Language Processing Conference (ArabicNLP 2024), August 2024, Bangkok. Association for Computational Linguistics.
+
 ```
 @inproceedings{araieval:arabicnlp2024-overview,
     title = {{ArAIEval Shared Task}: Propagandistic Techniques Detection in Unimodal and Multimodal Arabic Content},
@@ -54,13 +56,14 @@ Email: [araieval@googlegroups.com](araieval@googlegroups.com)
 Please find relevant papers below:
 
 <a id="1">[1]</a>
-Maram Hasanain, Md. Arid Hasan, Reem Suwaileh, Fatema Ahmed, Md. Rafiul Biswas, Wajdi Zaghouani, and Firoj Alam. "ArAIEval Shared Task: Propagandistic Techniques Detection in Unimodal and Multimodal Arabic Content". In Proceedings of the Second Arabic Natural Language Processing Conference (ArabicNLP 2024), August 2024, Bangkok. Association for Computational Linguistics.
+Maram Hasanain, and Fatema Ahmed and Firoj Alam. "Can GPT-4 Identify Propaganda? Annotation and Detection of Propaganda Spans in News Articles." arXiv preprint arXiv:2402.17478 (2024).
 <br>
 <a id="2">[2]</a>
-Maram Hasanain, Fatema Ahmed, and Firoj Alam. "Can GPT-4 Identify Propaganda? Annotation and Detection of Propaganda Spans in News Articles." In Proceedings of the 2024 Joint International Conference On Computational Linguistics, Language Resources And Evaluation (LREC-COLING 2024), 2024.
-<br>
-<a id="3">[3]</a>
 Maram Hasanain and Fatema Ahmed and Firoj Alam. "Large Language Models for Propaganda Span Annotation." arXiv preprint arXiv:2311.09812 (2023).
+<br>
+
+<a id="3">[3]</a>
+Dimitrov, Dimitar, Firoj Alam, Maram Hasanain, Abul Hasnat, Fabrizio Silvestri, Preslav Nakov, and Giovanni Da San Martino. "SemEval-2024 Task 4: Multilingual Detection of Persuasion Techniques in Memes." In *Proceedings of the 18th International Workshop on Semantic Evaluation (SemEval-2024)*, Mexico City, Mexico, June 2024. Association for Computational Linguistics.
 <br>
 <a id="4">[4]</a>
 Maram Hasanain, Firoj Alam, Hamdy Mubarak, Samir Abdaljalil, Wajdi Zaghouani, Preslav Nakov, Giovanni Da San Martino, and Abed Alhakim Freihat. 2023. "ArAIEval Shared Task: Persuasion Techniques and Disinformation Detection in Arabic Text." In Proceedings of the First Arabic Natural Language Processing Conference (ArabicNLP 2023), December. Singapore: Association for Computational Linguistics.
@@ -70,6 +73,13 @@ Firoj Alam, Hamdy Mubarak, Wajdi Zaghouani, Giovanni Da San Martino, and Preslav
 <br>
 
 ```
+@article{hasanain2023large,
+  title={Large Language Models for Propaganda Span Annotation},
+  author={Hasanain, Maram and Ahmed, Fatema and Alam, Firoj},
+  journal={arXiv preprint arXiv:2311.09812},
+  year={2023}
+}
+
 @inproceedings{hasanain2024can,
   title={Can GPT-4 Identify Propaganda? Annotation and Detection of Propaganda Spans in News Articles},
   author={Hasanain, Maram and Ahmed, Fatema and Alam, Firoj},
@@ -78,11 +88,14 @@ Firoj Alam, Hamdy Mubarak, Wajdi Zaghouani, Giovanni Da San Martino, and Preslav
   year={2024}
 }
 
-@article{hasanain2023large,
-  title={Large Language Models for Propaganda Span Annotation},
-  author={Hasanain, Maram and Ahmed, Fatema and Alam, Firoj},
-  journal={arXiv preprint arXiv:2311.09812},
-  year={2023}
+@InProceedings{dimitrov-EtAl:2024:SemEval2024,
+  author    = {Dimitrov, Dimitar and Alam, Firoj and Hasanain, Maram and Hasnat, Abul and Silvestri, Fabrizio and Nakov, Preslav and Martino, Giovanni Da San},
+  title     = {SemEval-2024 Task 4: Multilingual Detection of Persuasion Techniques in Memes},
+  booktitle      = {Proceedings of the 18th International Workshop on Semantic Evaluation (SemEval-2024)},
+  month          = {June},
+  year           = {2024},
+  address        = {Mexico City, Mexico},
+  publisher      = {Association for Computational Linguistics}
 }
 
 @inproceedings{araieval:arabicnlp2023-overview,
