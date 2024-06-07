@@ -56,23 +56,36 @@ Email: [araieval@googlegroups.com](araieval@googlegroups.com)
 Please find relevant papers below:
 
 <a id="1">[1]</a>
-Maram Hasanain, and Fatema Ahmed and Firoj Alam. "Can GPT-4 Identify Propaganda? Annotation and Detection of Propaganda Spans in News Articles." arXiv preprint arXiv:2402.17478 (2024).
+Firoj Alam, Abul Hasnat, Fatema Ahmed, Md Arid Hasan, and Maram Hasanain. "ArMeme: Propagandistic Content in Arabic Memes." Last modified 2024. arXiv preprint arXiv:2406.03916.
 <br>
 <a id="2">[2]</a>
+Maram Hasanain, Fatema Ahmad, and Firoj Alam. 2024. Can GPT-4 Identify Propaganda? Annotation and Detection of Propaganda Spans in News Articles. In Proceedings of the 2024 Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING 2024), pages 2724–2744, Torino, Italia. ELRA and ICCL.
+<br>
+<a id="3">[3]</a>
 Maram Hasanain and Fatema Ahmed and Firoj Alam. "Large Language Models for Propaganda Span Annotation." arXiv preprint arXiv:2311.09812 (2023).
 <br>
 
-<a id="3">[3]</a>
+<a id="4">[4]</a>
 Dimitrov, Dimitar, Firoj Alam, Maram Hasanain, Abul Hasnat, Fabrizio Silvestri, Preslav Nakov, and Giovanni Da San Martino. "SemEval-2024 Task 4: Multilingual Detection of Persuasion Techniques in Memes." In *Proceedings of the 18th International Workshop on Semantic Evaluation (SemEval-2024)*, Mexico City, Mexico, June 2024. Association for Computational Linguistics.
 <br>
-<a id="4">[4]</a>
+<a id="5">[5]</a>
 Maram Hasanain, Firoj Alam, Hamdy Mubarak, Samir Abdaljalil, Wajdi Zaghouani, Preslav Nakov, Giovanni Da San Martino, and Abed Alhakim Freihat. 2023. "ArAIEval Shared Task: Persuasion Techniques and Disinformation Detection in Arabic Text." In Proceedings of the First Arabic Natural Language Processing Conference (ArabicNLP 2023), December. Singapore: Association for Computational Linguistics.
 <br>
-<a id="5">[5]</a>
+<a id="6">[6]</a>
 Firoj Alam, Hamdy Mubarak, Wajdi Zaghouani, Giovanni Da San Martino, and Preslav Nakov. 2022. "Overview of the WANLP 2022 Shared Task on Propaganda Detection in Arabic.", In Proceedings of the Seventh Arabic Natural Language Processing Workshop (WANLP), 108–118, December. Abu Dhabi, United Arab Emirates (Hybrid): Association for Computational Linguistics. [https://aclanthology.org/2022.wanlp-1.11](https://aclanthology.org/2022.wanlp-1.11).
 <br>
 
 ```
+@article{alam2024armeme,
+  title={{ArMeme}: Propagandistic Content in Arabic Memes},
+  author={Alam, Firoj and Hasnat, Abul and Ahmed, Fatema and Hasan, Md Arid and Hasanain, Maram},
+  year={2024},
+  eprint={2406.03916},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL},
+}
+
+@inproceedings{hasanain2024can
 @article{hasanain2023large,
   title={Large Language Models for Propaganda Span Annotation},
   author={Hasanain, Maram and Ahmed, Fatema and Alam, Firoj},
@@ -100,7 +113,7 @@ Firoj Alam, Hamdy Mubarak, Wajdi Zaghouani, Giovanni Da San Martino, and Preslav
 }
 
 @inproceedings{araieval:arabicnlp2023-overview,
-    title = "ArAIEval Shared Task: Persuasion Techniques and Disinformation Detection in Arabic Text",
+    title = "{ArAIEval Shared Task}: Persuasion Techniques and Disinformation Detection in Arabic Text",
     author = "Hasanain, Maram and Alam, Firoj and Mubarak, Hamdy, and Abdaljalil, Samir  and Zaghouani, Wajdi and Nakov, Preslav  and Da San Martino, Giovanni and Freihat, Abed Alhakim",
     booktitle = "Proceedings of the First Arabic Natural Language Processing Conference (ArabicNLP 2023)",
     month = Dec,
