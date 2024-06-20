@@ -80,12 +80,9 @@ Firoj Alam, Hamdy Mubarak, Wajdi Zaghouani, Giovanni Da San Martino, and Preslav
   title={{ArMeme}: Propagandistic Content in Arabic Memes},
   author={Alam, Firoj and Hasnat, Abul and Ahmed, Fatema and Hasan, Md Arid and Hasanain, Maram},
   year={2024},
-  eprint={2406.03916},
-  archivePrefix={arXiv},
-  primaryClass={cs.CL},
+  journal={arXiv preprint arXiv:2406.03916},
 }
 
-@inproceedings{hasanain2024can
 @article{hasanain2023large,
   title={Large Language Models for Propaganda Span Annotation},
   author={Hasanain, Maram and Ahmed, Fatema and Alam, Firoj},
